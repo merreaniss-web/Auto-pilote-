@@ -1,12 +1,14 @@
-# NORTHSTAR 737NG — Reference Edition
+# NORTHSTAR 737NG — Photo Reference Training Lab
 
-## Publication GitHub Pages
-1. Create a GitHub repository.
-2. Upload `index.html` to the repository root.
-3. Open Settings → Pages.
-4. Select Deploy from a branch, branch `main`, folder `/ (root)`, then Save.
+Version HTML autonome pour GitHub Pages.
 
-The application is a standalone HTML file and uses no build step or external JavaScript library.
+## Publication
+1. Créer un dépôt GitHub.
+2. Déposer `index.html` à la racine du dépôt.
+3. Ouvrir **Settings → Pages**.
+4. Choisir **Deploy from a branch**, branche `main`, dossier `/ (root)`, puis enregistrer.
 
-## Training limitation
-This is a non-certified educational simulation. Panels and controls are a visual/interaction approximation based on the user-provided 737NG reference images. System logic, flight model, navigation database, procedures and performance calculations are simplified. Do not use it for real-world flight operations or as a substitute for approved Boeing documentation or an approved simulator.
+Les photographies de référence sont intégrées au HTML. Aucune bibliothèque ou ressource externe n'est nécessaire.
+
+## Limites
+Simulation pédagogique 2D non certifiée et non approuvée par Boeing. Les modèles physiques, bases de navigation, procédures et certains systèmes sont simplifiés. Ne pas utiliser pour préparer ou exécuter un vol réel ni comme substitut au FCOM, QRH ou à un simulateur agréé.
